@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "rootDir": "./src",
+    "outDir": "./dist", 
+    "module": "commonjs",
+    "target": "ES2020",
+    "types": ["node"],
+    "sourceMap": true,
+    "strict": false,
+    "skipLibCheck": true,
+    "allowSyntheticDefaultImports": true,
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "moduleResolution": "node",
+    "skipDefaultLibCheck": true,
+    "noResolve": false
+  },
+  "ts-node": {
+    "esm": false
+  }
+}
